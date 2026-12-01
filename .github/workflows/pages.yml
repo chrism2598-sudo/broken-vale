@@ -27,6 +27,16 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      # TEST builds for device testing (M64 vs M65c1): copied into dist/test/ only, after the production build.
+      # The production root (dist/index.html, dist/assets, dist/diag, …) is built from source exactly as before.
+      # To remove the test builds later: delete pages-test/ (this step then does nothing) and push.
+      - name: Add test builds (test subpath only)
+        run: |
+          if [ -d pages-test/test ]; then
+            if [ -e dist/test ]; then echo "dist/test already exists: refusing to overwrite"; exit 1; fi
+            cp -r pages-test/test dist/test
+            echo "root bundle: $(grep -o 'index-[A-Za-z0-9_-]*\.js' dist/index.html)"
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

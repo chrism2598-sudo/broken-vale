@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#3a2e1f"/><stop offset="1" stop-color="#1d1810"/></radialGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f0d48a" stop-opacity="0.55"/><stop offset="1" stop-color="#f0d48a" stop-opacity="0"/></radialGradient>
+<linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0d48a"/><stop offset="1" stop-color="#c98f34"/></linearGradient>
+<clipPath id="disc"><circle cx="256" cy="256" r="178"/></clipPath>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<circle cx="256" cy="256" r="186" fill="none" stroke="#d5a54a" stroke-width="12"/>
+<circle cx="256" cy="256" r="170" fill="none" stroke="#8a6a32" stroke-width="3"/>
+<g clip-path="url(#disc)">
+<circle cx="256" cy="214" r="92" fill="url(#glow)"/>
+<polygon points="112,352 204,182 228,226 240,352" fill="#6e7276"/>
+<polygon points="204,182 172,352 112,352" fill="#4a4d50"/>
+<polygon points="204,182 228,226 214,236" fill="#9a9ea2"/>
+<polygon points="272,352 282,246 312,166 400,352" fill="#6e7276"/>
+<polygon points="312,166 342,352 400,352" fill="#4a4d50"/>
+<polygon points="312,166 282,246 300,236" fill="#9a9ea2"/>
+<rect x="60" y="348" width="392" height="120" fill="#241c13"/>
+<polyline points="256,262 249,292 262,318 254,350" fill="none" stroke="#e8c66e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<polygon points="256,164 284,214 256,264 228,214" fill="url(#lamp)" stroke="#8a6a32" stroke-width="3"/>
+<polygon points="256,190 270,214 256,238 242,214" fill="#f4e6bf"/>
+<line x1="96" y1="350" x2="416" y2="350" stroke="#d5a54a" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+</svg>
